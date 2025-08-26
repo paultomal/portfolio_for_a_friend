@@ -80,7 +80,7 @@ function DeansListSlideshow({ images, onImageClick }: { images: string[], onImag
 
             {/* Image info overlay */}
             <div className="absolute bottom-0 left-0 right-0 p-3 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-black/80 to-transparent">
-              <h4 className="font-semibold text-sm">Dean's List Honor</h4>
+              <h4 className="font-semibold text-sm">Dean&apos;s List Honor</h4>
               <p className="text-xs opacity-90">5 Consecutive Times Achievement - Image {currentSlide + 1} of {images.length}</p>
             </div>
 
@@ -615,7 +615,7 @@ export default function AwardsPage() {
                 </>
               ) : (
                 <>
-                  <h3 className="font-semibold text-lg">Dean's List Honor</h3>
+                  <h3 className="font-semibold text-lg">Dean&apos;s List Honor</h3>
                   <p className="text-sm opacity-90">
                     {currentImageIndex + 1} of {deansListImages.length} - 5 Consecutive Times Achievement
                   </p>
